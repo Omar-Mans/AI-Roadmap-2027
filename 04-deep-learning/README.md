@@ -3,12 +3,11 @@
 [⬅ Previous: Machine Learning](../03-machine-learning/README.md) · [Back to overview](../README.md) · [Next: NLP & Transformers ➡](../05-nlp-transformers/README.md)
 
 **Goal:** train, debug, and apply deep neural networks, especially for computer vision and sequences.
-**Duration:** 6 weeks at ~10 hrs/week.
 **Prerequisite:** [Level 3, section 2.4](../03-machine-learning/README.md#24-ensemble-learning--deep-learning-introduction) (what a neural network is, activations, backpropagation).
 
-### 📅 Weekly Plan
+### 🧭 Learning Path
 
-| Week | Topics | Sections |
+| Step | Topics | Sections |
 |:--:|:--|:--|
 | **1** | Neural network recap, first DNN projects (classification & regression) | [1](#1-neural-network-basics-recap--first-projects) |
 | **2** | Training deep networks: optimizers, batch norm, dropout, regularization, callbacks | [2](#2-training-deep-networks) |
@@ -24,7 +23,7 @@
 | Course | Role | How to use it |
 |:--|:--|:--|
 | [Dr. Ahmed Yousry - Advanced ML + Azure AI](https://www.youtube.com/playlist?list=PLPBnj6azlABapMXzdpFXBScfZerZygcrz) (videos #70–#91) | 🇪🇬 **Primary Arabic:** short and project-oriented | Follow the numbered videos in each topic |
-| [Hesham Asem - الدورة الكاملة للتعلم العميق](https://www.youtube.com/playlist?list=PL6-3IRz2XF5X-lzMZdmkvGAx1a3kIm7_I) (videos #1–#10) | 🇪🇬 **Deep-dive Arabic:** ~2 hours per video, theory-heavy | Use it for CNN & Computer Vision, or whenever Yousry's version is too short |
+| [Hesham Asem - الدورة الكاملة للتعلم العميق](https://www.youtube.com/playlist?list=PL6-3IRz2XF5X-lzMZdmkvGAx1a3kIm7_I) (videos #1–#10) | 🇪🇬 **Deep-dive Arabic:** long, theory-heavy videos | Use it for CNN & Computer Vision, or whenever Yousry's version is too short |
 | [Andrew Ng - Deep Learning Specialization](https://www.coursera.org/specializations/deep-learning) | 🇬🇧 **Primary English** | Courses 1, 2, 4, 5 |
 | [fast.ai - Practical Deep Learning for Coders](https://course.fast.ai/) | 🇬🇧 Practical, top-down | Lessons 1–4 |
 | [Andrej Karpathy - Neural Networks: Zero to Hero](https://karpathy.ai/zero-to-hero.html) | 🇬🇧 Build networks from scratch | micrograd + makemore videos |
@@ -58,7 +57,7 @@
 |:--|:--|:--|:--|
 | Convolutional neural networks | [#4 · CNN part 1](https://www.youtube.com/watch?v=QRJytuaNPc0&list=PL6-3IRz2XF5X-lzMZdmkvGAx1a3kIm7_I&index=4) <br> [#5 · CNN part 2](https://www.youtube.com/watch?v=Xb4hCYRJwC4&list=PL6-3IRz2XF5X-lzMZdmkvGAx1a3kIm7_I&index=5) | [#76 · Understanding CNN](https://www.youtube.com/watch?v=XD_aFUsdfec&list=PLPBnj6azlABapMXzdpFXBScfZerZygcrz&index=76) <br> [#77 · CNN project on MNIST (70k images)](https://www.youtube.com/watch?v=hVcQsF6PwGU&list=PLPBnj6azlABapMXzdpFXBScfZerZygcrz&index=77) | Deep Learning Specialization, Course 4 · *Hands-On ML*, ch. 14 |
 | Image classification | [#6 · Image Classification](https://www.youtube.com/watch?v=-YfAPhunMiM&list=PL6-3IRz2XF5X-lzMZdmkvGAx1a3kIm7_I&index=6) | — | [fast.ai](https://course.fast.ai/) lessons 1–3 |
-| Transfer learning | [#7 · Transfer Learning part 1](https://www.youtube.com/watch?v=Mg-wOaX7WWw&list=PL6-3IRz2XF5X-lzMZdmkvGAx1a3kIm7_I&index=7) <br> [#8 · Transfer Learning part 2](https://www.youtube.com/watch?v=azXWNjc_U94&list=PL6-3IRz2XF5X-lzMZdmkvGAx1a3kIm7_I&index=8) | [#78 · Transfer learning understanding](https://www.youtube.com/watch?v=nc_XMws6aTo&list=PLPBnj6azlABapMXzdpFXBScfZerZygcrz&index=78) | Deep Learning Specialization, Course 4 (week 2) |
+| Transfer learning | [#7 · Transfer Learning part 1](https://www.youtube.com/watch?v=Mg-wOaX7WWw&list=PL6-3IRz2XF5X-lzMZdmkvGAx1a3kIm7_I&index=7) <br> [#8 · Transfer Learning part 2](https://www.youtube.com/watch?v=azXWNjc_U94&list=PL6-3IRz2XF5X-lzMZdmkvGAx1a3kIm7_I&index=8) | [#78 · Transfer learning understanding](https://www.youtube.com/watch?v=nc_XMws6aTo&list=PLPBnj6azlABapMXzdpFXBScfZerZygcrz&index=78) | Deep Learning Specialization, Course 4 (module 2) |
 | Transfer-learning projects | — | [#81 · Brain stroke classification (TL + ensembles)](https://www.youtube.com/watch?v=s8NU6hY6SeU&list=PLPBnj6azlABapMXzdpFXBScfZerZygcrz&index=81) <br> [#82 · Knee roughness project](https://www.youtube.com/watch?v=HS8polCblos&list=PLPBnj6azlABapMXzdpFXBScfZerZygcrz&index=82) <br> [#83 · Chest X-ray pneumonia (Kaggle dataset)](https://www.youtube.com/watch?v=0gsrH7_gH6I&list=PLPBnj6azlABapMXzdpFXBScfZerZygcrz&index=83) | [fast.ai](https://course.fast.ai/) |
 | Object detection *(optional)* | [#9 · Object Detection](https://www.youtube.com/watch?v=hBjDTH1loxQ&list=PL6-3IRz2XF5X-lzMZdmkvGAx1a3kIm7_I&index=9) | — | [Ultralytics YOLO Docs](https://docs.ultralytics.com/) |
 | OCR *(optional)* | [#10 · OCR](https://www.youtube.com/watch?v=vxTs0MO7LXk&list=PL6-3IRz2XF5X-lzMZdmkvGAx1a3kIm7_I&index=10) | — | — |

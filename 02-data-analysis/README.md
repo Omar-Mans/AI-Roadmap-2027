@@ -6,25 +6,23 @@ A structured learning path to become a Data Analyst, moving through data analysi
 
 > **Prerequisite:** [Level 1: Beginner](../01-beginner/README.md). Python, Statistics, and the Python data packages (NumPy, Pandas, Matplotlib, Seaborn, EDA, web scraping) are all covered there. This track focuses on the **data analysis tools**.
 >
-> **Going for ML / AI instead?** Skip this track and go to [Machine Learning](../03-machine-learning/README.md). SQL from this track is still **recommended** for you (weeks 3–5).
+> **Going for ML / AI instead?** Skip this track and go to [Machine Learning](../03-machine-learning/README.md). SQL from this track is still **recommended** for you.
 
-**Duration:** 8 weeks at ~10 hrs/week.
+### 🧭 Learning Path
 
-### 📅 Weekly Plan
-
-| Weeks | Tool session | Thinking session (same weeks) |
+| Step | Tool session | Thinking session (alongside) |
 |:--:|:--|:--|
-| **1–2** | Excel & Power Query | Data Field Overview · Data Thinking |
-| **3–5** | SQL - PostgreSQL | Analytical Thinking · Business Thinking |
-| **6** | Power BI | Problem Solving |
-| **7** | DAX | Data Storytelling |
-| **8** | Projects & Portfolio | — |
+| **1** | Excel & Power Query | Data Field Overview · Data Thinking |
+| **2** | SQL - PostgreSQL | Analytical Thinking · Business Thinking |
+| **3** | Power BI | Problem Solving |
+| **4** | DAX | Data Storytelling |
+| **5** | Projects & Portfolio | — |
 
 ------------------------------------------------------------------------
 
 ## 1. Roadmap
 
-The route of this track: each tool stage, with the thinking sessions studied in the same weeks. *Python*, *Statistics*, the Python data packages, and *Web scraping* are covered in [Level 1: Beginner](../01-beginner/README.md).
+The route of this track: each tool stage, with the thinking sessions studied alongside it. *Python*, *Statistics*, the Python data packages, and *Web scraping* are covered in [Level 1: Beginner](../01-beginner/README.md).
 
 ```mermaid
 flowchart LR

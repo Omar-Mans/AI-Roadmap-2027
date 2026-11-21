@@ -3,12 +3,11 @@
 [⬅ Previous: Deep Learning](../04-deep-learning/README.md) · [Back to overview](../README.md) · [Next: LLM Engineering ➡](../06-llm-engineering/README.md)
 
 **Goal:** process and model text, from classical NLP to Transformers and Hugging Face, as the bridge to LLMs.
-**Duration:** 5 weeks at ~10 hrs/week.
 **Prerequisite:** PyTorch basics from [Level 4, section 7](../04-deep-learning/README.md#7-pytorch-before-nlp). Hugging Face fine-tuning in this level runs on PyTorch.
 
-### 📅 Weekly Plan
+### 🧭 Learning Path
 
-| Week | Topics | Sections |
+| Step | Topics | Sections |
 |:--:|:--|:--|
 | **1** | Classical NLP: tokenization, cleaning, BoW, N-grams, TF-IDF, NER | [1](#1-classical-nlp) |
 | **2** | Word embeddings + text classification & sentiment analysis | [2](#2-word-embeddings) · [3](#3-text-applications) |
