@@ -1,4 +1,4 @@
-# 📊 Track 1: Data Analysis
+# 📊 Level 2: Data Analysis *(Track 1)*
 
 [⬅ Previous: Beginner](../01-beginner/README.md) · [Back to overview](../README.md)
 
@@ -24,9 +24,26 @@ A structured learning path to become a Data Analyst, moving through data analysi
 
 ## 1. Roadmap
 
-The following diagram is the original roadmap used as the main reference for this learning path. *Python basics*, *Statistics*, *Python deep* (the data packages), and *Web scraping* are now covered in [Level 1: Beginner](../01-beginner/README.md).
+The route of this track: each tool stage, with the thinking sessions studied in the same weeks. *Python*, *Statistics*, the Python data packages, and *Web scraping* are covered in [Level 1: Beginner](../01-beginner/README.md).
 
-![Original Data Analyst Roadmap](assets/data-analyst-roadmap.png)
+```mermaid
+flowchart LR
+    T1["Excel &<br/>Power Query"] --> T2["SQL<br/>PostgreSQL"] --> T3["Power BI"] --> T4["DAX"] --> P["💼 Projects &<br/>Portfolio"]
+    T1 -.- S1(["Data Field Overview"])
+    T1 -.- S2(["Data Thinking"])
+    T2 -.- S3(["Analytical Thinking"])
+    T2 -.- S4(["Business Thinking"])
+    T3 -.- S5(["Problem Solving"])
+    T4 -.- S6(["Data Storytelling"])
+    classDef tool fill:#EEEDFE,stroke:#534AB7,color:#26215C
+    classDef think fill:#E1F5EE,stroke:#0F6E56,color:#04342C
+    classDef proj fill:#F1EFE8,stroke:#5F5E5A,color:#2C2C2A
+    class T1,T2,T3,T4 tool
+    class S1,S2,S3,S4,S5,S6 think
+    class P proj
+```
+
+> 🟪 Tool stage · 🟩 Thinking session
 
 ------------------------------------------------------------------------
 
@@ -37,7 +54,7 @@ This section covers the technical tools and skills required for a Data Analyst. 
 | Session | Arabic Resources 🇪🇬 | English Resources 🇬🇧 | Learning Objectives |
 |---|---|---|---|
 | **Excel & Power Query** | [Excel Fundamentals](https://www.youtube.com/playlist?list=PLX7gALGQvxQMNbo5l17pbf9peUT6npncF) <br> [Excel for Data Analysis - Mohamed Al Assaal](https://www.youtube.com/playlist?list=PLXlHqMRg9lAbetpJy3ePXsN0sj9Zs-pvT) <br> [Power Query](https://www.youtube.com/playlist?list=PL5NlUYOM2iOioKHGTJKFkykyp1oudj4HC) | [Luke Barousse - Excel for Data Analytics](https://www.youtube.com/watch?v=pCJ15nGFgVg) | Work with spreadsheets, formulas, lookup functions, data cleaning, sorting, filtering, Pivot Tables, charts, and Power Query for importing and transforming data. |
-| **SQL - PostgreSQL** | [akwad dev - كورس SQL باستخدام PostgreSQL](https://www.youtube.com/channel/UC9jjjYAEkTBgcdBsGlGV78w) | [Alex The Analyst - PostgreSQL Series (Part 1)](https://www.youtube.com/watch?v=USOqNVz3gXQ) <br> [Alex The Analyst - PostgreSQL Series Code (GitHub)](https://github.com/AlexTheAnalyst/PostgresqlYouTubeSeries) <br> **No-install option:** [DataCamp - Associate Data Analyst in SQL](https://app.datacamp.com/learn/career-tracks/associate-data-analyst-in-sql) | Learn SQL from basic to advanced levels, including SELECT, filtering, aggregation, JOINs, subqueries, CTEs, window functions, and solving business questions using PostgreSQL. |
+| **SQL - PostgreSQL** | [akwad dev - تعلم SQL باستخدام PostgreSQL](https://www.youtube.com/playlist?list=PLvsVwFBrUFQplD5VLJEntt7DUHSV8Jjij) | [Alex The Analyst - PostgreSQL Series (Part 1)](https://www.youtube.com/watch?v=USOqNVz3gXQ) <br> [Alex The Analyst - PostgreSQL Series Code (GitHub)](https://github.com/AlexTheAnalyst/PostgresqlYouTubeSeries) <br> **No-install option:** [DataCamp - Associate Data Analyst in SQL](https://app.datacamp.com/learn/career-tracks/associate-data-analyst-in-sql) | Learn SQL from basic to advanced levels, including SELECT, filtering, aggregation, JOINs, subqueries, CTEs, window functions, and solving business questions using PostgreSQL. |
 | **Power BI** | [Zanoon Lab - Power BI](https://www.youtube.com/@ZanoonLab/playlists) <br> [Fouad Zawadi - Power BI](https://www.youtube.com/@fzawadi/playlists) | [Alex The Analyst - Power BI Playlist](https://www.youtube.com/playlist?list=PLUaB-1hjhk8HqnmK0gQhfmIdCbxwoAoys) <br> [Alex - Full Power BI Project](https://www.youtube.com/watch?v=I0vQ_VLZTWg) | Import data, transform and clean it using Power Query, create data models and relationships, design interactive reports and dashboards, and communicate insights visually. |
 | **DAX** | [Munthir Saffan - DAX](https://www.youtube.com/playlist?list=PLof3yw6ZFPFh6VZ7wlSH4D10kjy4Dteoc) | [Alex The Analyst - How to Use DAX in Power BI](https://www.youtube.com/watch?v=vcijg0gUXSg) | Learn calculated columns, measures, DAX functions, CALCULATE, SUMX, filter context, row context, time intelligence, and advanced calculations in Power BI. |
 | **Projects & Portfolio** | [Sahm Academy - كورس تحليل البيانات عمليًا (Guided Projects)](https://www.youtube.com/watch?v=a8dy3NwsZa8) | [Alex The Analyst - Portfolio Projects](https://www.youtube.com/playlist?list=PLUaB-1hjhk8H48Pj32z4GZgGWyylqv85f) <br> [Baraa - SQL Projects](https://www.youtube.com/@DataWithBaraa) | Apply the acquired skills through real-world projects, document the analysis process, publish projects on GitHub, build a professional portfolio, and demonstrate practical analytical abilities. |

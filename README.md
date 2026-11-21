@@ -24,12 +24,12 @@ flowchart LR
 
 | Level | Folder | Main focus | Duration* | Exit project |
 |:--|:--|:--|--:|:--|
-| 🟢 **Beginner** *(shared)* | [`01-beginner`](01-beginner/README.md) | Python, OOP, Statistics & Probability, Python data packages (NumPy, Pandas, cleaning, RegEx, Matplotlib, Seaborn, EDA) | 10–12 weeks | EDA notebook |
-| 📊 **Track 1: Data Analysis** | [`02-data-analysis`](02-data-analysis/README.md) | Data analysis tools: Excel, Power Query, SQL (PostgreSQL), Power BI, DAX, Thinking sessions | 8 weeks | DA portfolio projects |
-| 🟡 **Track 2: Intermediate** | [`03-machine-learning`](03-machine-learning/README.md) | Math for ML, supervised, unsupervised, ensembles, intro to neural networks, **FastAPI vs Flask vs Django** | 8 weeks | ML model served through an API |
-| 🔴 **Track 2: Advanced** | [`04-deep-learning`](04-deep-learning/README.md) | ANN training, CNN, transfer learning, XAI, autoencoders, GANs, RNN/LSTM | 6 weeks | Transfer-learning image classifier |
-| 🔴 **Track 2: Advanced** | [`05-nlp-transformers`](05-nlp-transformers/README.md) | Classical NLP, embeddings, attention, Transformers, Hugging Face | 5 weeks | Fine-tuned text classifier |
-| 🔴 **Track 2: Advanced** | [`06-llm-engineering`](06-llm-engineering/README.md) | 5 phases: LLM foundations → RAG & context engineering → agents → evaluation → production (LLMOps) | 20 weeks | A shipped, evaluated LLM application |
+| 🟢 **Level 1 · Beginner** *(shared)* | [`01-beginner`](01-beginner/README.md) | Python, OOP, Statistics & Probability, Python data packages (NumPy, Pandas, cleaning, RegEx, Matplotlib, Seaborn, EDA) | 10–12 weeks | EDA notebook |
+| 📊 **Level 2 · Data Analysis** *(Track 1)* | [`02-data-analysis`](02-data-analysis/README.md) | Data analysis tools: Excel, Power Query, SQL (PostgreSQL), Power BI, DAX, Thinking sessions | 8 weeks | DA portfolio projects |
+| 🟡 **Level 3 · Machine Learning** *(Track 2)* | [`03-machine-learning`](03-machine-learning/README.md) | Math for ML, supervised, unsupervised, ensembles, intro to neural networks, **FastAPI vs Flask vs Django** | 8 weeks | ML model served through an API |
+| 🔴 **Level 4 · Deep Learning** *(Track 2)* | [`04-deep-learning`](04-deep-learning/README.md) | ANN training, CNN, transfer learning, XAI, autoencoders, GANs, RNN/LSTM, PyTorch basics | 6 weeks | Transfer-learning image classifier |
+| 🔴 **Level 5 · NLP & Transformers** *(Track 2)* | [`05-nlp-transformers`](05-nlp-transformers/README.md) | Classical NLP, embeddings, attention, Transformers, Hugging Face | 5 weeks | Fine-tuned text classifier |
+| 🔴 **Level 6 · LLM Engineering** *(Track 2)* | [`06-llm-engineering`](06-llm-engineering/README.md) | 5 phases: LLM foundations → RAG & context engineering → agents → evaluation → production (LLMOps) | 20 weeks | A shipped, evaluated LLM application |
 
 \* At ~10 hrs/week. Every level has a **📅 weekly plan** at the top of its README. Durations are estimates, not deadlines. Move on when you can **apply** the skills, not merely when you finish a playlist.
 
@@ -48,10 +48,8 @@ flowchart LR
 ai-roadmap-2027/
 ├── README.md                      ← you are here (overview)
 ├── 01-beginner/README.md          ← Python, OOP, Statistics, Python data packages (shared)
-├── 02-data-analysis/
-│   ├── README.md                  ← Track 1: DA tools + thinking sessions
-│   └── assets/data-analyst-roadmap.png
-├── 03-machine-learning/README.md  ← Track 2 starts: ML + FastAPI vs Flask vs Django
+├── 02-data-analysis/README.md     ← Level 2 · Track 1: DA tools + thinking sessions
+├── 03-machine-learning/README.md  ← Level 3 · Track 2 starts: ML + FastAPI vs Flask vs Django
 ├── 04-deep-learning/README.md
 ├── 05-nlp-transformers/README.md
 ├── 06-llm-engineering/README.md   ← 5 phases: Foundations → RAG → Agents → Evaluation → Production

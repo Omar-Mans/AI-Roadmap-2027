@@ -1,9 +1,10 @@
-# 🔴 Level 3: Advanced · NLP & Transformers
+# 🔴 Level 5: Advanced · NLP & Transformers
 
 [⬅ Previous: Deep Learning](../04-deep-learning/README.md) · [Back to overview](../README.md) · [Next: LLM Engineering ➡](../06-llm-engineering/README.md)
 
 **Goal:** process and model text, from classical NLP to Transformers and Hugging Face, as the bridge to LLMs.
 **Duration:** 5 weeks at ~10 hrs/week.
+**Prerequisite:** PyTorch basics from [Level 4, section 7](../04-deep-learning/README.md#7-pytorch-before-nlp). Hugging Face fine-tuning in this level runs on PyTorch.
 
 ### 📅 Weekly Plan
 
@@ -13,7 +14,7 @@
 | **2** | Word embeddings + text classification & sentiment analysis | [2](#2-word-embeddings) · [3](#3-text-applications) |
 | **3** | Attention & Transformers | [4](#4-attention--transformers) |
 | **4** | Hugging Face: Hub, Transformers library, pipelines, fine-tuning | [5](#5-hugging-face) |
-| **5** | Exit project | [Exit project](#-level-3-nlp-exit-project) |
+| **5** | Exit project | [Exit project](#-level-5-exit-project) |
 
 ------------------------------------------------------------------------
 
@@ -27,7 +28,7 @@
 | [Stanford CME295 - Transformers and Large Language Models (2025)](https://www.youtube.com/playlist?list=PLoROMvodv4rOCXd21gf0CF4xr35yINeOy) | 🇬🇧 Deep academic reference for Transformers and LLMs |
 
 > **⏭️ Skip or treat as optional from Hesham Asem:**
-> [#12 · Text scraping](https://www.youtube.com/watch?v=LlAWXYB7Xk0&list=PL6-3IRz2XF5X-lzMZdmkvGAx1a3kIm7_I&index=12) (covered in Data Analysis) · [#18 · Clustering part 1](https://www.youtube.com/watch?v=EkAjh6mvoHU&list=PL6-3IRz2XF5X-lzMZdmkvGAx1a3kIm7_I&index=18) & [#19 · Text clustering part 2](https://www.youtube.com/watch?v=U1IF6yKHDnE&list=PL6-3IRz2XF5X-lzMZdmkvGAx1a3kIm7_I&index=19) (covered in ML) · [#22 · WordCloud, translation, text generation](https://www.youtube.com/watch?v=P5NBEsx5Qro&list=PL6-3IRz2XF5X-lzMZdmkvGAx1a3kIm7_I&index=22), [#23 · Chatbot part 1](https://www.youtube.com/watch?v=20_UTn2F8iA&list=PL6-3IRz2XF5X-lzMZdmkvGAx1a3kIm7_I&index=23) & [#24 · part 2](https://www.youtube.com/watch?v=U-mFAGIfxoY&list=PL6-3IRz2XF5X-lzMZdmkvGAx1a3kIm7_I&index=24) (pre-LLM methods; [Level 6](../06-llm-engineering/README.md) builds chatbots the modern way) · [#25 · What next after the course](https://www.youtube.com/watch?v=HncbTdgNLvs&list=PL6-3IRz2XF5X-lzMZdmkvGAx1a3kIm7_I&index=25)
+> [#12 · Text scraping](https://www.youtube.com/watch?v=LlAWXYB7Xk0&list=PL6-3IRz2XF5X-lzMZdmkvGAx1a3kIm7_I&index=12) (covered in [Beginner](../01-beginner/README.md)) · [#18 · Clustering part 1](https://www.youtube.com/watch?v=EkAjh6mvoHU&list=PL6-3IRz2XF5X-lzMZdmkvGAx1a3kIm7_I&index=18) & [#19 · Text clustering part 2](https://www.youtube.com/watch?v=U1IF6yKHDnE&list=PL6-3IRz2XF5X-lzMZdmkvGAx1a3kIm7_I&index=19) (covered in ML) · [#22 · WordCloud, translation, text generation](https://www.youtube.com/watch?v=P5NBEsx5Qro&list=PL6-3IRz2XF5X-lzMZdmkvGAx1a3kIm7_I&index=22), [#23 · Chatbot part 1](https://www.youtube.com/watch?v=20_UTn2F8iA&list=PL6-3IRz2XF5X-lzMZdmkvGAx1a3kIm7_I&index=23) & [#24 · part 2](https://www.youtube.com/watch?v=U-mFAGIfxoY&list=PL6-3IRz2XF5X-lzMZdmkvGAx1a3kIm7_I&index=24) (pre-LLM methods; [Level 6](../06-llm-engineering/README.md) builds chatbots the modern way) · [#25 · What next after the course](https://www.youtube.com/watch?v=HncbTdgNLvs&list=PL6-3IRz2XF5X-lzMZdmkvGAx1a3kIm7_I&index=25)
 
 ------------------------------------------------------------------------
 
@@ -69,7 +70,7 @@
 
 ------------------------------------------------------------------------
 
-## ✅ Level 3 (NLP) Exit Project
+## ✅ Level 5 Exit Project
 
 Build an **Arabic or English sentiment / text classifier** twice: once with **TF-IDF + a classical ML model**, and once by **fine-tuning a pretrained Transformer** from the Hugging Face Hub. Compare accuracy, speed, and errors, and publish the model on the Hub.
 

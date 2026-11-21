@@ -65,7 +65,7 @@
 - Write functions and classes independently, without copying a tutorial line by line.
 - Explain mean, median, variance, standard deviation, distributions, and hypothesis testing in simple terms.
 - Manipulate real tabular data with Pandas and build readable plots.
-- **Mini project (after week 7):** a small **CSV summary tool** in Python that reads a CSV and prints column types, missing values, and descriptive statistics.
+- **Mini project (after week 7):** a small **CSV summary tool** in plain Python, using the built-in `csv` module (Pandas comes in week 8), that reads a CSV and prints column types, missing values, and descriptive statistics.
 - **Checkpoint project (week 12): EDA notebook.** Pick a real-world dataset and publish a notebook on GitHub with:
   - a short description of the dataset and the questions you investigate,
   - data-quality checks and documented cleaning decisions,

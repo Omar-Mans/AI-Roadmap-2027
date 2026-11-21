@@ -1,4 +1,4 @@
-# 🔴 Level 3: Advanced · LLMs, RAG, Agents & LLMOps
+# 🔴 Level 6: Advanced · LLMs, RAG, Agents & LLMOps
 
 [⬅ Previous: NLP & Transformers](../05-nlp-transformers/README.md) · [Back to overview](../README.md)
 
@@ -14,7 +14,7 @@
 | [**5 · Production (LLMOps)**](#phase-5--production-llmops-weeks-1620) | 16–20 | Fine-tuning, inference, cost & latency, security, shipping | **Ship it** (final project) |
 
 ```text
-Phase 1 ──► Phase 2 ──► Phase 3 ──► Phase 4 ──► Phase 5 ──► Careers
+Phase 1 ──► Phase 2 ──► Phase 3 ──► Phase 4 ──► Phase 5
 Foundations   RAG          Agents      Evaluation  Production
 (3 weeks)     (5 weeks)    (4 weeks)   (3 weeks)   (5 weeks)
 ```
@@ -40,7 +40,7 @@ Foundations   RAG          Agents      Evaluation  Production
 
 | Week | Station | Topics to learn | Arabic 🇪🇬 | English 🇬🇧 |
 |:--:|:--|:--|:--|:--|
-| **1** | **LLM intuition** | Tokens, pretraining vs post-training (SFT, RLHF), context window, sampling (temperature, top-p), hallucinations, closed vs open-weight models | [AI Plus (Mohamed Elshamy) - RAG ببساطة](https://www.youtube.com/watch?v=LIFyBPDkluI) | [Karpathy - Intro to LLMs](https://www.youtube.com/watch?v=zjkBMFhNj_g) · [Karpathy - Deep Dive into LLMs](https://www.youtube.com/watch?v=7xTGNNLPyMI) |
+| **1** | **LLM intuition** | Tokens, pretraining vs post-training (SFT, RLHF), context window, sampling (temperature, top-p), hallucinations, closed vs open-weight models | [Mustafa Othman - Large Language Models (LLMs) Basics](https://www.youtube.com/watch?v=5kjo-WFaDEM) <br> [Ahmed Elemam - شرح ال LLMs من الصفر مع أبوبكر سليمان](https://www.youtube.com/watch?v=kSQcSzPyRIU) | [Karpathy - Intro to LLMs](https://www.youtube.com/watch?v=zjkBMFhNj_g) · [Karpathy - Deep Dive into LLMs](https://www.youtube.com/watch?v=7xTGNNLPyMI) |
 | **2** | **Calling LLM APIs** | SDKs, chat format, streaming, structured output (JSON / Pydantic), tool calling | — | [Anthropic API Docs](https://docs.claude.com/en/docs/intro) · [OpenAI API Docs](https://developers.openai.com/api/docs/overview) |
 | **3** | **Prompting** | System prompts, few-shot, chain of thought, structured prompts, prompt templates | — | [Anthropic - Prompt Engineering Guide](https://docs.claude.com/en/docs/build-with-claude/prompt-engineering/overview) · [OpenAI - Prompt Engineering Guide](https://developers.openai.com/api/docs/guides/prompt-engineering) |
 | **3** | **Caching & cost** | Token pricing, prompt caching, response caching, model routing (small vs large), batch APIs | — | [Anthropic - Prompt Caching](https://docs.claude.com/en/docs/build-with-claude/prompt-caching) |
@@ -55,7 +55,7 @@ Foundations   RAG          Agents      Evaluation  Production
 |:--:|:--|:--|:--|:--|
 | **4** | **Context engineering** | What goes into the context window and why, summarization and compaction, long context vs retrieval | — | [Anthropic - Effective Context Engineering for AI Agents](https://www.anthropic.com/engineering/effective-context-engineering-for-ai-agents) |
 | **4** | **Embeddings & vector DBs** | Embedding models, similarity search, vector DBs (Chroma, Qdrant, pgvector) | [Eslam Younis - RAG vs Fine-Tuning](https://www.youtube.com/watch?v=cktH8EtbXmc) | [DeepLearning.AI - Short Courses](https://www.deeplearning.ai/short-courses/) |
-| **5** | **RAG basics** | Loading documents, chunking, retrieval, answer generation, RAG vs fine-tuning | [**Abu Bakr Soliman - mini-RAG course**](https://www.youtube.com/watch?v=Vv6e2Rb1Q6w) <br> Ahmed Yousry [#100 · RAG on Microsoft Azure](https://www.youtube.com/watch?v=1a1OI3oqI2k&list=PLPBnj6azlABapMXzdpFXBScfZerZygcrz&index=100) | *AI Engineering*, ch. 6 |
+| **5** | **RAG basics** | Loading documents, chunking, retrieval, answer generation, RAG vs fine-tuning | [**Abu Bakr Soliman - mini-RAG course**](https://www.youtube.com/watch?v=Vv6e2Rb1Q6w) <br> [AI Plus (Mohamed Elshamy) - RAG ببساطة](https://www.youtube.com/watch?v=LIFyBPDkluI) <br> Ahmed Yousry [#100 · RAG on Microsoft Azure](https://www.youtube.com/watch?v=1a1OI3oqI2k&list=PLPBnj6azlABapMXzdpFXBScfZerZygcrz&index=100) | *AI Engineering*, ch. 6 |
 | **6** | **Advanced RAG** | Hybrid search (BM25 + vectors), reranking, citations, agentic RAG | mini-RAG (continued) <br> [Koura Bytes - RAG vs Agentic RAG](https://www.youtube.com/watch?v=70ySUGPkTVY) | [DeepLearning.AI - Short Courses (RAG)](https://www.deeplearning.ai/short-courses/) |
 | **7** | **MCP & A2A** | Model Context Protocol (tools, resources, prompts; build an MCP server), Agent-to-Agent protocol | — | [Model Context Protocol](https://modelcontextprotocol.io) · [A2A Protocol](https://a2a-protocol.org) |
 | **8** | 🏗 **Project week** | Build and polish the phase project | | |
@@ -69,7 +69,7 @@ Foundations   RAG          Agents      Evaluation  Production
 | Week | Station | Topics to learn | Arabic 🇪🇬 | English 🇬🇧 |
 |:--:|:--|:--|:--|:--|
 | **9** | **Agent design** | Workflows vs agents, tool use, ReAct loop, planning, routing, orchestrator–workers, when *not* to use an agent | [Ahmed Elemam - Building AI agents with LangGraph](https://www.youtube.com/watch?v=Jyfa8Spk-GQ) | [Anthropic - Building Effective Agents](https://www.anthropic.com/engineering/building-effective-agents) |
-| **10** | **Memory & frameworks** | Short-term vs long-term memory, state; LangGraph, OpenAI Agents SDK / Claude Agent SDK, CrewAI. Learn **one** framework well, and know how to write an agent loop with no framework. | [Youssef Hosni - Intro to AI agents & LangGraph](https://www.youtube.com/watch?v=VzMkFbWt7Uc) <br> [Ahmad Alseirafi - LangChain AI Agent](https://www.youtube.com/watch?v=m0MvYmIKV9w) | [LangGraph Docs](https://langchain-ai.github.io/langgraph/) · [Hugging Face - AI Agents Course](https://huggingface.co/learn/agents-course) |
+| **10** | **Memory & frameworks** | Short-term vs long-term memory, state; LangGraph, OpenAI Agents SDK / Claude Agent SDK, CrewAI. Learn **one** framework well, and know how to write an agent loop with no framework. | [Youssef Hosni - Intro to AI agents & LangGraph](https://www.youtube.com/watch?v=VzMkFbWt7Uc) <br> [Ahmad Alseirafi - LangChain AI Agent](https://www.youtube.com/watch?v=m0MvYmIKV9w) | [LangGraph Docs](https://docs.langchain.com/oss/python/langgraph/overview) · [Hugging Face - AI Agents Course](https://huggingface.co/learn/agents-course) |
 | **11** | **Safety & reliability** | Guardrails, human-in-the-loop, sandboxed code execution, retries, timeouts, step limits | — | [OWASP Top 10 for LLM Applications](https://genai.owasp.org/llm-top-10/) |
 | **11** | **Voice & browser** *(optional)* | Speech-to-text / text-to-speech pipelines, browser-use agents | Ahmed Yousry [#107 · Speech to text with Azure](https://www.youtube.com/watch?v=6QIey2ThYk4&list=PLPBnj6azlABapMXzdpFXBScfZerZygcrz&index=107) | Provider realtime/voice docs |
 | **12** | 🏗 **Project week** | Build and polish the phase project | | |

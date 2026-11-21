@@ -1,4 +1,4 @@
-# 🟡 Level 2: Intermediate · Machine Learning
+# 🟡 Level 3: Intermediate · Machine Learning
 
 [⬅ Previous: Beginner](../01-beginner/README.md) · [Back to overview](../README.md) · [Next: Deep Learning ➡](../04-deep-learning/README.md)
 
@@ -177,7 +177,7 @@ A model inside a notebook helps nobody. This closing topic teaches you to put a 
 
 ------------------------------------------------------------------------
 
-## ✅ Level 2 Exit Project
+## ✅ Level 3 Exit Project
 
 An end-to-end ML project: **EDA → preprocessing `Pipeline` → model comparison against a baseline → error analysis**. Track the experiments with **MLflow** and serve the best model through a **FastAPI** `/predict` endpoint running in **Docker**. Include a clear README with setup steps, results, and limitations.
 

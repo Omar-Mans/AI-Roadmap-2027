@@ -1,10 +1,10 @@
-# 🔴 Level 3: Advanced · Deep Learning
+# 🔴 Level 4: Advanced · Deep Learning
 
 [⬅ Previous: Machine Learning](../03-machine-learning/README.md) · [Back to overview](../README.md) · [Next: NLP & Transformers ➡](../05-nlp-transformers/README.md)
 
 **Goal:** train, debug, and apply deep neural networks, especially for computer vision and sequences.
 **Duration:** 6 weeks at ~10 hrs/week.
-**Prerequisite:** [Level 2, section 2.4](../03-machine-learning/README.md#24-ensemble-learning--deep-learning-introduction) (what a neural network is, activations, backpropagation).
+**Prerequisite:** [Level 3, section 2.4](../03-machine-learning/README.md#24-ensemble-learning--deep-learning-introduction) (what a neural network is, activations, backpropagation).
 
 ### 📅 Weekly Plan
 
@@ -15,7 +15,7 @@
 | **3** | CNNs & image classification | [3](#3-cnn--computer-vision) |
 | **4** | Transfer learning + projects *(object detection & OCR optional)* | [3](#3-cnn--computer-vision) |
 | **5** | Explainable AI + RNN / LSTM / GRU | [4](#4-explainable-ai-xai) · [5](#5-sequence-models) |
-| **6** | Generative models *(optional)* + exit project | [6](#6-generative-models-optional) · [Exit project](#-level-3-deep-learning-exit-project) |
+| **6** | PyTorch basics + exit project · Generative models *(optional)* | [7](#7-pytorch-before-nlp) · [Exit project](#-level-4-exit-project) · [6](#6-generative-models-optional) |
 
 ------------------------------------------------------------------------
 
@@ -30,7 +30,7 @@
 | [Andrej Karpathy - Neural Networks: Zero to Hero](https://karpathy.ai/zero-to-hero.html) | 🇬🇧 Build networks from scratch | micrograd + makemore videos |
 | Aurélien Géron - *Hands-On Machine Learning* · [notebooks](https://github.com/ageron/handson-ml3) | 🇬🇧 Book | Chapters 10–17 |
 
-> **Framework:** both Arabic playlists use **Keras / TensorFlow**. That is fine for this level. Before [Level 6](../06-llm-engineering/README.md), also learn **PyTorch** with [PyTorch - Learn the Basics](https://docs.pytorch.org/tutorials/beginner/basics/intro.html), since most LLM tooling is built on it.
+> **Framework:** both Arabic playlists use **Keras / TensorFlow**. That is fine for this level. Before moving to [Level 5: NLP](../05-nlp-transformers/README.md), learn **PyTorch** ([section 7](#7-pytorch-before-nlp)): Hugging Face fine-tuning in Level 5 and most LLM tooling in Level 6 are built on it.
 
 ------------------------------------------------------------------------
 
@@ -82,10 +82,18 @@
 | Autoencoders | [#86 · Understanding autoencoders](https://www.youtube.com/watch?v=0Z7fr4m0HNA&list=PLPBnj6azlABapMXzdpFXBScfZerZygcrz&index=86) <br> [#87 · Denoising projects (dental, brain tumor)](https://www.youtube.com/watch?v=OIEK0xon_MI&list=PLPBnj6azlABapMXzdpFXBScfZerZygcrz&index=87) | *Hands-On ML*, ch. 17 |
 | GANs | [#88 · GAN complete project](https://www.youtube.com/watch?v=if7ukaVMGbs&list=PLPBnj6azlABapMXzdpFXBScfZerZygcrz&index=88) | *Hands-On ML*, ch. 17 |
 
+## 7. PyTorch *(before NLP)*
+
+Required before [Level 5](../05-nlp-transformers/README.md): Hugging Face `Trainer` and most LLM libraries run on PyTorch.
+
+| Topic | English 🇬🇧 | Learning Objectives |
+|:--|:--|:--|
+| PyTorch basics | [PyTorch - Learn the Basics](https://docs.pytorch.org/tutorials/beginner/basics/intro.html) | Tensors, autograd, `Dataset` & `DataLoader`, building models with `nn.Module`, writing the training loop, saving and loading models. Re-implement one of this level's Keras projects (e.g., the MNIST CNN) in PyTorch. |
+
 ------------------------------------------------------------------------
 
-## ✅ Level 3 (Deep Learning) Exit Project
+## ✅ Level 4 Exit Project
 
-An **image classifier using transfer learning** (e.g., medical X-rays, plant diseases, or Egyptian food), with data augmentation, learning curves, a comparison against a CNN built from scratch, and a **Grad-CAM** explanation of the predictions. Serve it with FastAPI like in Level 2.
+An **image classifier using transfer learning** (e.g., medical X-rays, plant diseases, or Egyptian food), with data augmentation, learning curves, a comparison against a CNN built from scratch, and a **Grad-CAM** explanation of the predictions. Serve it with FastAPI like in Level 3.
 
 [⬅ Previous: Machine Learning](../03-machine-learning/README.md) · [Back to overview](../README.md) · [Next: NLP & Transformers ➡](../05-nlp-transformers/README.md)
